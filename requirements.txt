@@ -1,0 +1,9 @@
+streamlit
+sentence-transformers
+PyPDF2
+faiss-cpu
+numpy
+openai
+torch
+transformers
+scikit-learn
